@@ -93,22 +93,6 @@ Results show:
 6. Select new design points via EI
 7. Iterate until convergence
 
----
-
-## Repository Structure
-
-```
-src/
-  fem/             # FEM model generation and analysis
-  aeroelastic/     # DLM and flutter analysis
-  optimization/    # SBO (Kriging, EI, sampling)
-
-examples/
-  run_case.m       # Example optimization workflow
-```
-
----
-
 ## Related Publication
 
 **Kilimtzidis & Kostopoulos**
